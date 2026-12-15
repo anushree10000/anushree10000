@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" font-family="Fira Code, monospace">
+  <rect width="480" height="320" rx="16" fill="#1a1b27"/>
+  <circle cx="240" cy="160" r="110" fill="none" stroke="#c96561" stroke-opacity=".35" stroke-width="2" stroke-dasharray="6 8">
+    <animateTransform attributeName="transform" type="rotate" from="0 240 160" to="360 240 160" dur="30s" repeatCount="indefinite"/>
+  </circle>
+  <path id="orbit" d="M240,50 A110,110 0 1,1 239.9,50" fill="none"/>
+  <circle r="7" fill="#ff7a90">
+    <animateMotion dur="4s" repeatCount="indefinite" rotate="auto"><mpath href="#orbit"/></animateMotion>
+  </circle>
+  <circle cx="240" cy="160" r="42" fill="#c96561">
+    <animate attributeName="r" values="40;46;40" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="240" y="166" text-anchor="middle" fill="#fff" font-size="18" font-weight="700">LLM</text>
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <g><rect x="200" y="32" width="80" height="34" rx="17" fill="#24283b" stroke="#ff7a90"/><text x="240" y="54" fill="#ff7a90">PLAN</text>
+      <animate attributeName="opacity" values="1;.45;.45;.45;1" dur="4s" repeatCount="indefinite"/></g>
+    <g><rect x="310" y="143" width="80" height="34" rx="17" fill="#24283b" stroke="#ff7a90"/><text x="350" y="165" fill="#ff7a90">TOOLS</text>
+      <animate attributeName="opacity" values=".45;1;.45;.45;.45" dur="4s" repeatCount="indefinite"/></g>
+    <g><rect x="200" y="254" width="80" height="34" rx="17" fill="#24283b" stroke="#ff7a90"/><text x="240" y="276" fill="#ff7a90">ACT</text>
+      <animate attributeName="opacity" values=".45;.45;1;.45;.45" dur="4s" repeatCount="indefinite"/></g>
+    <g><rect x="90" y="143" width="80" height="34" rx="17" fill="#24283b" stroke="#ff7a90"/><text x="130" y="165" fill="#ff7a90">REFLECT</text>
+      <animate attributeName="opacity" values=".45;.45;.45;1;.45" dur="4s" repeatCount="indefinite"/></g>
+  </g>
+</svg>

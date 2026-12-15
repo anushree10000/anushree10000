@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" font-family="Fira Code, monospace">
+<rect width="480" height="320" rx="16" fill="#1a1b27"/>
+<line x1="70" y1="70" x2="240" y2="45" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="70" x2="240" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="70" x2="240" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="70" x2="240" y2="275" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="160" x2="240" y2="45" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="160" x2="240" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="160" x2="240" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="160" x2="240" y2="275" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="250" x2="240" y2="45" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="250" x2="240" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="250" x2="240" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="70" y1="250" x2="240" y2="275" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="45" x2="410" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="45" x2="410" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="115" x2="410" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="115" x2="410" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="205" x2="410" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="205" x2="410" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="275" x2="410" y2="115" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<line x1="240" y1="275" x2="410" y2="205" stroke="#c96561" stroke-opacity=".5" stroke-width="1.5" stroke-dasharray="4 10"><animate attributeName="stroke-dashoffset" from="28" to="0" dur="1.2s" repeatCount="indefinite"/></line>
+<circle cx="70" cy="70" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="0.00s" repeatCount="indefinite"/></circle>
+<circle cx="70" cy="160" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="0.25s" repeatCount="indefinite"/></circle>
+<circle cx="70" cy="250" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="0.50s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="45" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="0.75s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="115" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="1.00s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="205" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="1.25s" repeatCount="indefinite"/></circle>
+<circle cx="240" cy="275" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="1.50s" repeatCount="indefinite"/></circle>
+<circle cx="410" cy="115" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="1.75s" repeatCount="indefinite"/></circle>
+<circle cx="410" cy="205" r="14" fill="#24283b" stroke="#ff7a90" stroke-width="2"><animate attributeName="fill" values="#24283b;#ff7a90;#24283b" dur="2.4s" begin="2.00s" repeatCount="indefinite"/></circle>
+<text x="70" y="305" text-anchor="middle" fill="#a9b1d6" font-size="12">input</text>
+<text x="240" y="305" text-anchor="middle" fill="#a9b1d6" font-size="12">reason</text>
+<text x="410" y="305" text-anchor="middle" fill="#a9b1d6" font-size="12">action</text>
+</svg>
